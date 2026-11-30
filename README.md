@@ -2,7 +2,7 @@
 
 I'm from Oslo, Norway. Currently employed at Sopra Steria as a Tech and Team Lead within Observability & AIOps. 
 
-I graduated from "Den Polytekniske Høgskole" in the year 2000, specializing in software development and network administration, but I wouldn't really say I've ever worked as a developer. I've mostly worked as a consultant and/or presales in the Observability space (_long before it was called "observability"_). 
+I graduated from "Den Polytekniske Høgskole" in the year 2000, specializing in software development and network administration, but I wouldn't really say I've ever worked as a full time developer. I've mostly worked as a consultant and/or presales in the Observability space (_long before it was called "observability"_). 
 
 I have some experience in scripting using BASH, VBA, Powershell, KQL and DAX, but these days I mostly dabble with Claude Code and Mistral Vibe.
 
