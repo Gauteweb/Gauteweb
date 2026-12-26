@@ -4,7 +4,7 @@ I'm from Oslo, Norway. Currently employed at Sopra Steria as a Tech and Team Lea
 
 I graduated from "Den Polytekniske Høgskole" in the year 2000, specializing in software development and network administration, but I wouldn't really say I've ever worked as a full time developer. I've mostly worked as a consultant and/or presales in the Observability space (_long before it was called "observability"_). 
 
-I have some experience in scripting using BASH, VBA, Powershell, KQL and DAX, but these days I mostly dabble with Claude Code and Mistral Vibe.
+I have some experience in scripting using BASH, VBA, Powershell, KQL and DAX, but these days I mostly dabble with Claude Code and Mistral Vibe creating small utilities for macOS, Linux and Android.
 
 If you would like to get in thouch, please <a href="https://social.gaute.space/users/gaute" rel="me">follow me on the Fediverse</a> where I post more or less daily.
 
